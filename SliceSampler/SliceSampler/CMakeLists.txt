@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(SliceSampler VERSION 1.0.0)
+project(SliceLab VERSION 1.0.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -23,7 +23,7 @@ if(APPLE)
     list(APPEND PLUGIN_FORMATS AU)
 endif()
 
-juce_add_plugin(SliceSampler
+juce_add_plugin(SliceLab
     COMPANY_NAME "SliceLab"
     IS_SYNTH TRUE
     NEEDS_MIDI_INPUT TRUE
@@ -31,10 +31,10 @@ juce_add_plugin(SliceSampler
     PLUGIN_MANUFACTURER_CODE Slcl
     PLUGIN_CODE Slsm
     FORMATS ${PLUGIN_FORMATS}
-    PRODUCT_NAME "SliceSampler"
+    PRODUCT_NAME "SliceLab"
     COPY_PLUGIN_AFTER_BUILD ${COPY_FLAG})
 
-target_sources(SliceSampler PRIVATE
+target_sources(SliceLab PRIVATE
     Source/PluginProcessor.cpp
     Source/PluginProcessor.h
     Source/PluginEditor.cpp
@@ -47,12 +47,12 @@ target_sources(SliceSampler PRIVATE
     Source/RhythmGenerator.h
     Source/Look.h)
 
-target_compile_definitions(SliceSampler PUBLIC
+target_compile_definitions(SliceLab PUBLIC
     JUCE_WEB_BROWSER=0
     JUCE_USE_CURL=0
     JUCE_VST3_CAN_REPLACE_VST2=0)
 
-target_link_libraries(SliceSampler
+target_link_libraries(SliceLab
     PRIVATE
         juce::juce_audio_utils
     PUBLIC

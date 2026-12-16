@@ -1,4 +1,4 @@
-# SliceSampler (VST3 / Standalone / AU)
+# SliceLab (VST3 / Standalone / AU)
 
 Load up to three samples, slice them, pick the slices you want to keep in a bank per sample, and build a new loop
 on the multi lane from those banks - by hand or with rhythm algorithms. Pitch and process each slice (or each

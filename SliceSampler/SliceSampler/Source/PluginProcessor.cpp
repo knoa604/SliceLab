@@ -16,9 +16,9 @@ namespace
     juce::PropertiesFile::Options settingsOptions()
     {
         juce::PropertiesFile::Options o;
-        o.applicationName = "SliceSampler";
+        o.applicationName = "SliceLab";
         o.filenameSuffix = ".settings";
-        o.folderName = "SliceSampler";
+        o.folderName = "SliceLab";
         o.osxLibrarySubFolder = "Application Support";
         o.storageFormat = juce::PropertiesFile::storeAsXML;
         return o;
