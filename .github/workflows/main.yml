@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Configure
-        run: cmake -B build -DCMAKE_BUILD_TYPE=Release -DCOPY_AFTER_BUILD=OFF
+        run: cmake -S SliceSampler/SliceSampler -B build -DCMAKE_BUILD_TYPE=Release -DCOPY_AFTER_BUILD=OFF
 
       - name: Build
         run: cmake --build build --config Release --parallel
